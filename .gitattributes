@@ -1,0 +1,8 @@
+# Normalize text files for a clean GitHub diff; keep binary assets untouched.
+* text=auto eol=lf
+
+# PowerShell packaging script is kept as UTF-8 with BOM and CRLF in working trees.
+*.ps1 text eol=crlf
+
+*.png binary
+*.ico binary
